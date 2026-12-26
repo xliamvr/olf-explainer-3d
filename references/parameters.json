@@ -1,0 +1,10 @@
+{
+  "canvas": {"width": 1080, "height": 1920, "fps": 30, "aspect": "9:16"},
+  "duration_seconds": {"content": [30, 38], "logo_outro_max": 3},
+  "audio": {"loudness_lufs_target": -19, "true_peak_db_max": -1, "narration_required": true, "mid_video_silence_allowed": false},
+  "camera": {"never_static": true, "beat_seconds": [1, 2], "primary_transition": "zoom_through_frame", "secondary_transition": "color_mood_dissolve", "hard_cut_max": 3, "dutch_angle": true, "foreground_framing_required": true},
+  "caption": {"words_per_display": [1, 2], "follow_narration_word": true, "style": "bold_white_dark_shadow", "vertical_position_percent": [72, 78], "emoji": false, "highlight_color": false},
+  "set": {"true_3d_required": true, "textured": true, "soft_shadows": true, "empty_background_is_failure": true, "info_as_set_props": true},
+  "character": {"white_oval_head": true, "slim_body": true, "distinct_clothing_color_per_character": true, "expression_changes_with_narration": true, "face_closeup_per_scene_min": 1},
+  "render": {"deterministic_timeline": true, "crf": [17, 18], "gpu_path": "threejs_webcodecs", "no_gpu_benchmark_required": true, "still_proof_frames": 6}
+}

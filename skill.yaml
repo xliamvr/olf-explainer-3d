@@ -1,0 +1,12 @@
+name: olf_explainer_3d
+title: OLF Explainer 3D
+version: 1.0.0
+pillar: APOLLO
+description: "Skill explainer animasi 3D vertikal satu kamera tanpa putus: set 3D padat, zoom tembus bingkai, beat 1-2 detik, caption 1 kata mengikuti narasi."
+entry: skill.md
+templates: templates/
+workflow: workflow/workflow.md
+parameters: references/parameters.json
+research: references/analisis-style.md
+owner: xliamvr - Olympus Forge
+license: MIT
