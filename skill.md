@@ -63,6 +63,13 @@ variasinya.
 ## Render cepat tanpa menurunkan kualitas
 - Timeline deterministik: setiap frame fungsi murni dari waktu, supaya bisa
   di-render sebagian, diulang, dan dicek per frame.
+- Jalur visual yang terbukti mendekati referensi: keyframe still dibuat dengan
+  model gambar AI memakai still pertama yang lolos sebagai referensi karakter
+  dan set untuk still berikutnya (wide, close-up, detail, malam, bahaya),
+  lalu digerakkan kamera virtual (zoom/orbit/parallax) dan/atau image-to-video.
+  Three.js prosedural dari primitif terbukti terlalu jauh dari referensi pada
+  tes OLF 2026-12-27 (v1 dan v2 ditolak pemilik); jangan jadikan jalur utama
+  kecuali aset 3D-nya memang berkualitas film.
 - Di perangkat ber-GPU: Three.js + WebCodecs VideoEncoder (encode hardware),
   langkah frame tetap 1/30 detik, bukan rekam realtime yang bisa drop frame.
 - Di mesin tanpa GPU: jangan janji Three.js cepat sebelum benchmark scene
