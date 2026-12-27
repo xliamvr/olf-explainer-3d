@@ -57,6 +57,14 @@ Baca dan terapkan skill relevan sebelum produksi, minimal
   Topik menyesuaikan ketersediaan model legal, jangan salah label spesies.
 - Karakter orang memakai maskot blok original. Hewan, benda, dan map yang
   dijelaskan tetap realistis legal.
+- **Subjek yang dijelaskan tetap sesuai topiknya.** APOLLO menjelaskan hewan,
+  semesta, tubuh manusia, dan sejenisnya: yang tampil model 3D subjek itu
+  sendiri, bukan maskot menggantikannya. Bahas buaya, tampil karakter/model
+  3D buaya; bahas planet, tampil planet; bahas jantung, tampil jantung.
+  Maskot/stickman pemilik berperan presenter yang menunjuk, menyentuh, dan
+  berinteraksi dengan model subjek. Model subjek realistis legal, ber-rig
+  bila harus bergerak, lisensi dicatat, jangan salah label spesies/organ.
+  Karakter pemilik hanya dipakai sesudah tes dan acc pemilik.
 - Kamera bermain, angle dan transisi bervariasi hasil riset, tidak dua beat
   berurutan sama. Fokus berubah tiap 3 sampai 5 detik.
 - Grading sinematik konsisten, cahaya menyatu latar, bayangan kontak.
