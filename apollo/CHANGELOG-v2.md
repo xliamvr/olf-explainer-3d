@@ -1,5 +1,5 @@
 # Upgrade olf_faceless_video_gate v1 -> v2 kandidat
-Status: KANDIDAT, belum di-apply ke APOLLO, menunggu tes + acc pemilik.
+Status: v2 ter-upgrade di repo atas perintah pemilik 2026-12-27; pengiriman ke APOLLO menunggu acc pemilik. Diff terhadap v1: hanya judul yang berubah, tidak ada baris standar v1 yang dihapus.
 
 [DIUBAH]
 - Ditambah mode explainer 3D satu kamera: set padat, foreground, Dutch angle,
