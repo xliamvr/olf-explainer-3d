@@ -18,15 +18,6 @@ Beda yang kelihatan:
 - [ ] Panel, label, subtitle zona aman, tidak menutup objek utama
 - [ ] Tidak ada aset asing atau modul salah tempat
 
-## Bahasa editing explainer
-- [ ] Satu kamera tanpa putus, zoom tembus bingkai/dissolve suasana, hard cut <=3
-- [ ] Micro-beat 1-2 detik, close-up wajah tiap adegan, skala tokoh berani
-- [ ] Foreground framing + sudut miring, set padat bertekstur, latar tidak kosong
-- [ ] Warna bercerita, info jadi prop set, caption 1 kata mengikuti narasi
-- [ ] Tokoh bergerak sungguhan (rig/image-to-video), bukan keyframe diam
-- [ ] Narasi tanpa jeda hening di tengah, outro logo maks 3 detik
-- [ ] 6 still kunci dinilai pemilik sebelum render penuh
-
 ## Gerakan
 - [ ] Contact sheet 0,5 detik dan frame transisi dilihat
 - [ ] Tidak ada freeze, frame hilang, frame dobel
@@ -39,3 +30,17 @@ Beda yang kelihatan:
 - [ ] GAGAL, kekurangan dan detiknya:
 - [ ] Perbaikan dan render ulang:
 - [ ] Audit ulang sesudah perbaikan:
+
+## Tambahan v2 dari referensi
+
+- [ ] Satu kamera tanpa putus, zoom tembus bingkai, hard cut maks 3 bermotif narasi
+- [ ] Micro-beat 1-2 detik terasa di tiap rentang
+- [ ] Close-up wajah tiap adegan, atau close-up detail untuk objek tanpa wajah
+- [ ] Foreground dan sudut miring ringan tanpa menutup subjek
+- [ ] Set padat bertekstur, latar kosong atau polos = gagal
+- [ ] Warna bercerita mengikuti narasi
+- [ ] Tokoh bergerak sungguhan rig berengsel, langkah dan kontak tangan nyata
+- [ ] Info jadi prop set yang ditunjuk atau disentuh tokoh
+- [ ] Caption 1 kata 72-75 persen mode kata aktif
+- [ ] Narasi tanpa jeda hening panjang
+- [ ] Outro logo maks 3 detik sesudah CTA
