@@ -43,4 +43,3 @@ Beda yang kelihatan:
 - [ ] Info jadi prop set yang ditunjuk atau disentuh tokoh
 - [ ] Caption 1 kata 72-75 persen mode kata aktif
 - [ ] Narasi tanpa jeda hening panjang
-- [ ] Outro logo maks 3 detik sesudah CTA

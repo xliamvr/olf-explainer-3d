@@ -152,4 +152,3 @@ Standar v1 tidak dihapus. Tambahan v2:
 - Caption 1 kata di 72 sampai 75 persen sebagai mode kata aktif, melengkapi
   subtitle faceless maks 3 kata 68 sampai 72 persen.
 - Narasi tanpa jeda hening panjang, napas antar kalimat rapat.
-- Outro logo maks 3 detik di akhir, sesudah CTA, tidak menutup payoff.

@@ -10,9 +10,11 @@ kandidat v2 HEPHAESTUS di repo ini.
   close-up wajah tiap adegan, foreground + sudut miring, set padat
   bertekstur latar kosong gagal, warna bercerita, tokoh bergerak
   sungguhan rig Three.js berengsel, info jadi prop set, caption 1 kata
-  72-75 persen, narasi tanpa jeda hening, outro logo maks 3 detik.
+  72-75 persen, narasi tanpa jeda hening.
 - Checklist gerbang ditambah butir v2 yang sama.
 - Script audit tidak berubah dari v1.
 - Aturan subjek sesuai topik dan stickman pemilik belum masuk zip ini,
   menunggu acc pemilik terpisah.
 - Pengiriman ke APOLLO menunggu acc pemilik.
+- Outro logo dihapus 2026-12-27 atas perintah pemilik: itu layar akhir
+  TikTok dari video referensi, tidak dimasukkan ke skill APOLLO.
